@@ -101,10 +101,3 @@ Open `part-e-incident/INCIDENT.md`. Answer goes in `part-e-incident/ANSWER.md`.
    - 3–5 important prompts you gave
    - **at least 2 places where the AI was wrong or incomplete and how you caught it**
 
-## Rules
-
-- Internet and AI tools: allowed. Asking another person for help: not allowed.
-- Don't change the API response shapes the web app depends on, unless you also update the web app.
-- If something in the task is unclear, write your assumption in `NOTES.md` and move on.
-
-Good luck!
