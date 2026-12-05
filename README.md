@@ -33,14 +33,7 @@ npm install
 npm run dev         # app on http://localhost:5173
 ```
 
-Test users (password for all: `test1234`):
 
-| Email | Starting state |
-|---|---|
-| asha@test.com | 3 credits, 2 files, 14 past runs |
-| ravi@test.com | 0 credits |
-| neha@test.com | weekly plan that ended 3 days ago, 0 credits |
-| kiran@test.com | 1 credit |
 
 `npm run seed` resets the data at any time (restart the server after it).
 To pretend a payment happened: create an order in the app, then `npm run pay -- <orderId>`.
